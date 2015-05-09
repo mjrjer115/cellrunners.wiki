@@ -1,5 +1,5 @@
 If you need to add a new character, edit files in this order:
-* player.cpp
 * player.h
+* player.cpp
 * main.h
 * main.cpp
